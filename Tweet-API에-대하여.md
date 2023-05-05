@@ -31,41 +31,41 @@
 
 ---
 ## 타임라인 트윗 불러오기
-GET /tweets/timeline : 타임라인의 트윗 목록을 불러온다
+`GET /tweets/timeline` : 타임라인의 트윗 목록을 불러온다
 
 <br></br>
 
 ---
 ## 트윗 상세내용 불러오기
-GET /tweets/{id} : 특정 트윗의 상세내용을 불러온다
+`GET /tweets/{id}` : 특정 트윗의 상세내용을 불러온다
 
 <br></br>
 
 ---
 ## 트윗 하기
-POST /tweets : 새로운 트윗을 만든다
+`POST /tweets` : 새로운 트윗을 만든다
 
 <br></br>
 
 ---
 ## 트윗 삭제하기
-DELETE /tweets/{id} : 특정 트윗을 삭제한다
+`DELETE /tweets/{id}` : 특정 트윗을 삭제한다
 
 <br></br>
 
 ---
 ## 트윗에 좋아요 표현하기
-POST /tweets/{id}/like : 특정 트윗에 좋아요를 표현한다
+`POST /tweets/{id}/like` : 특정 트윗에 좋아요를 표현한다
 
-POST /tweets/{id}/unlike : 특정 트윗에 좋아요 표현을 취소한다
+`POST /tweets/{id}/unlike` : 특정 트윗에 좋아요 표현을 취소한다
 
 <br></br>
 
 ---
 ## 유저 연관 트윗 불러오기
-GET /tweets/users/{userId} : 특정 유저의 트윗 목록을 불러온다
+`GET /tweets/users/{userId}` : 특정 유저의 트윗 목록을 불러온다
 
-GET /tweets/users/{userId}/like : 특정 유저가 좋아요를 표현한 트윗 목록을 불러온다
+`GET /tweets/users/{userId}/like` : 특정 유저가 좋아요를 표현한 트윗 목록을 불러온다
 
 <br></br>
 
