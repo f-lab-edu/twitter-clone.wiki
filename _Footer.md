@@ -1,4 +1,4 @@
-# twitter-clone wiki page
+# twitter-clone wiki
 
 <br></br>
 
