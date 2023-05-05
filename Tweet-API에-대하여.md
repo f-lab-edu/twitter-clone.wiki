@@ -22,7 +22,7 @@
 |3|POST|/tweets|새 트윗 생성|
 |4|DELETE|/tweets/{id}|특정 트윗 삭제|
 |5|GET|/tweets/users/{userId}|특정 유저 트윗 목록 불러오기|
-|6|GET|/tweets/users/{userId}/like|특정 유저가 좋아요를 표시한 트윗 목록 불러오기|
+|6|GET|/tweets/users/{userId}/likes|특정 유저가 좋아요를 표시한 트윗 목록 불러오기|
 
 <br></br>
 
