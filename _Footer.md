@@ -1,3 +1,8 @@
 # twitter-clone wiki page
 
-test
+<br></br>
+
+## 위키페이지 메인
+- 이곳은 twitter-clone 프로젝트의 위키 페이지입니다.
+
+<br></br>
