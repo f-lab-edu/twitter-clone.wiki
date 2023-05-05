@@ -28,33 +28,33 @@
 
 ---
 ## 타임라인 트윗 불러오기
-`GET /tweets/timeline` : 타임라인의 트윗 목록을 조회하는 기능 제공
+- `GET /tweets/timeline` : 타임라인의 트윗 목록을 조회하는 기능 제공
 
 <br></br>
 
 ---
 ## 트윗 상세내용 불러오기
-`GET /tweets/{id}` : 특정 트윗의 상세내용을 조회하는 기능 제공
+- `GET /tweets/{id}` : 특정 트윗의 상세내용을 조회하는 기능 제공
 
 <br></br>
 
 ---
 ## 트윗 하기
-`POST /tweets` : 새로운 트윗을 생성하는 기능 제공
+- `POST /tweets` : 새로운 트윗을 생성하는 기능 제공
 
 <br></br>
 
 ---
 ## 트윗 삭제하기
-`DELETE /tweets/{id}` : 특정 트윗을 삭제하는 기능 제공
+- `DELETE /tweets/{id}` : 특정 트윗을 삭제하는 기능 제공
 
 <br></br>
 
 ---
 ## 유저 관련 트윗 불러오기
-`GET /users/{userId}/tweets` : 특정 유저의 트윗 목록을 조회하는 기능 제공
+- `GET /users/{userId}/tweets` : 특정 유저의 트윗 목록을 조회하는 기능 제공
 
-`GET /users/{userId}/like/tweets` : 특정 유저의 좋아요 표시 트윗 목록을 조회하는 기능 제공
+- `GET /users/{userId}/like/tweets` : 특정 유저의 좋아요 표시 트윗 목록을 조회하는 기능 제공
 
 <br></br>
 
