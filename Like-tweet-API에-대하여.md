@@ -30,7 +30,7 @@
 
 ---
 ## 좋아요 표현 유저 목록 조회
-`GET /tweets/{tweetId}/likes' : 특정 트윗에 좋아요를 표현한 유저 목록을 불러온다
+`GET /tweets/{tweetId}/likes` : 특정 트윗에 좋아요를 표현한 유저 목록을 불러온다
 
 <br></br>
 
