@@ -23,17 +23,17 @@
 
 ---
 ## 팔로우 하기
-`POST /users/{userId}/follow` : 특정 유저를 팔로우한다
+- `POST /users/{userId}/follow` : 특정 유저를 팔로우한다
 
-`POST /users/{userId}/unfollow` : 특정 유저에 대한 팔로우를 취소한다
+- `POST /users/{userId}/unfollow` : 특정 유저에 대한 팔로우를 취소한다
 
 <br></br>
 
 ---
 ## 팔로우 유저 목록 불러오기
-`GET /users/{userId}/following` 내가 팔로우하는 유저 목록 불러온다
+- `GET /users/{userId}/following` 내가 팔로우하는 유저 목록 불러온다
 
-`GET /users/{userId}/followed` 나를 팔로우하는 유저 목록을 불러온다
+- `GET /users/{userId}/followed` 나를 팔로우하는 유저 목록을 불러온다
 
 <br></br>
 
