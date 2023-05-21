@@ -4,7 +4,7 @@
 
 <br></br>
 
-## API specs
+## API specs(요구사항 명세)
 
 - [Follow API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/Follow-API에-대하여)
 - [Like Tweet API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/User-API에-대하여)
