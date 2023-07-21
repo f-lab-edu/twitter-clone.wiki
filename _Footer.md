@@ -6,10 +6,9 @@
 
 ## API specs(요구사항 명세)
 
-- [Follow API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/Follow-API에-대하여)
-- [Like Tweet API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/User-API에-대하여)
-- [Tweet API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/Tweet-API에-대하여)
-- [User API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/User-API에-대하여)
+- [API에 대하여](https://github.com/f-lab-edu/twitter-clone/wiki/User-API에-대하여)
+- [애플리케이션 정책](https://github.com/f-lab-edu/twitter-clone/wiki/Follow-API에-대하여)
+
 
 ## concepts
 
