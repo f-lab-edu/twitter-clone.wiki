@@ -12,5 +12,6 @@
 ### 비로그인시 조회 가능 항목
 (이외는 로그인/회원가입 폼 표시)
 - 개별 트윗(GET /tweets/{tweetId}
-- 특정 유저 타임라인(GET users/{userId})
+- 개별 유저 프로필(GET users/{userId})
+- 개별 유저 타임라인(구현 예정, GET users/{userId}/timeline)
 
